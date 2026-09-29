@@ -27,6 +27,8 @@ import time
 
 import requests
 
+import utils.transport
+import utils.session
 URL = os.environ.get("WATCH_URL", "https://justhoot.fun/")
 TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
